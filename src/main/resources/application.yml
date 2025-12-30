@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: miniature-barnacle
+  
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG
